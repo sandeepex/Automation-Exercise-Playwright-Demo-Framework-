@@ -1,0 +1,2 @@
+[INFO] [05/12/2026, 17:44:56] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:45:05] Successfully navigated to 'https://www.automationexercise.com'

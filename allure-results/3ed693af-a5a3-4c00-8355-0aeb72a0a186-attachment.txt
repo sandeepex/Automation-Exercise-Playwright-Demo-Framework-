@@ -1,0 +1,7 @@
+[INFO] [05-12-2026 18:03:00] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:03:12] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:03:12] Clicking on 'Signup/Login Link'
+[ERROR] [05-12-2026 18:03:27] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for getByRole('link', { name: 'Signup or Login' })
+

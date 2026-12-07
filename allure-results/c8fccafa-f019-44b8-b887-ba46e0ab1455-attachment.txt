@@ -1,0 +1,4 @@
+[INFO] [05-12-2026 18:02:51] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:58] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:58] Clicking on 'Cart Link'
+[INFO] [05-12-2026 18:03:00] [SUCCESS] Successfully clicked on 'Cart Link'

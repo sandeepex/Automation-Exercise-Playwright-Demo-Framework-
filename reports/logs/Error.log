@@ -1,0 +1,46 @@
+[ERROR] [05-12-2026 18:03:27] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Signup or Login' })[22m
+
+[ERROR] [05-12-2026 18:03:54] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Signup or Login' })[22m
+
+[ERROR] [05-12-2026 18:04:19] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Signup or Login' })[22m
+
+[ERROR] [05-12-2026 18:04:34] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Test Cases' })[22m
+
+[ERROR] [05-12-2026 18:04:46] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Test Cases' })[22m
+
+[ERROR] [05-12-2026 18:04:56] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Test Cases' })[22m
+
+[ERROR] [05-12-2026 18:05:14] Failed to click on 'API Testing Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'API Testing' }) resolved to 2 elements:
+    1) <a href="/api_list">…</a> aka getByRole('link', { name: ' API Testing' })
+    2) <div role="link" tabindex="0" data-google-vignette="false" data-google-interstitial="false" aria-label="API Testing tutorials" class="google-anno-skip google-anno-sc">…</div> aka getByRole('link', { name: 'API Testing tutorials' })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'API Testing' })[22m
+
+[ERROR] [05-12-2026 19:30:44] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[ERROR] [05-12-2026 19:30:46] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[ERROR] [05-12-2026 19:30:47] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[ERROR] [05-12-2026 19:30:49] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[ERROR] [05-12-2026 19:30:51] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[ERROR] [05-12-2026 19:30:53] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined

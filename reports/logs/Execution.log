@@ -1,0 +1,125 @@
+[INFO] [05-12-2026 18:00:31] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:00:42] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:00:43] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:00:52] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:00:53] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:00:58] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:12] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:20] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:33] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:39] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:52] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:58] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:01:58] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:05] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:06] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:13] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:13] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:18] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:19] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:25] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:25] Scrolling to element 'Subscription Heading'
+[INFO] [05-12-2026 18:02:25] [SUCCESS] Successfully scrolled to element 'Subscription Heading'
+[INFO] [05-12-2026 18:02:26] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:32] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:32] Scrolling to element 'Subscription Heading'
+[INFO] [05-12-2026 18:02:32] [SUCCESS] Successfully scrolled to element 'Subscription Heading'
+[INFO] [05-12-2026 18:02:32] Entering text into 'Subscription Email'
+[INFO] [05-12-2026 18:02:32] [SUCCESS] Successfully entered text into 'Subscription Email'
+[INFO] [05-12-2026 18:02:32] Clicking on 'Subscribe Button'
+[INFO] [05-12-2026 18:02:32] [SUCCESS] Successfully clicked on 'Subscribe Button'
+[INFO] [05-12-2026 18:02:33] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:40] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:40] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:48] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:48] Clicking on 'Products Link'
+[INFO] [05-12-2026 18:02:50] [SUCCESS] Successfully clicked on 'Products Link'
+[INFO] [05-12-2026 18:02:51] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:58] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:02:58] Clicking on 'Cart Link'
+[INFO] [05-12-2026 18:03:00] [SUCCESS] Successfully clicked on 'Cart Link'
+[INFO] [05-12-2026 18:03:00] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:03:12] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:03:12] Clicking on 'Signup/Login Link'
+[ERROR] [05-12-2026 18:03:27] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Signup or Login' })[22m
+
+[INFO] [05-12-2026 18:03:31] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:03:39] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:03:39] Clicking on 'Signup/Login Link'
+[ERROR] [05-12-2026 18:03:54] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Signup or Login' })[22m
+
+[INFO] [05-12-2026 18:03:58] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:04] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:04] Clicking on 'Signup/Login Link'
+[ERROR] [05-12-2026 18:04:19] Failed to click on 'Signup/Login Link'. locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Signup or Login' })[22m
+
+[INFO] [05-12-2026 18:04:26] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:34] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:34] Clicking on 'Test Cases Link'
+[ERROR] [05-12-2026 18:04:34] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Test Cases' })[22m
+
+[INFO] [05-12-2026 18:04:39] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:45] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:45] Clicking on 'Test Cases Link'
+[ERROR] [05-12-2026 18:04:46] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Test Cases' })[22m
+
+[INFO] [05-12-2026 18:04:51] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:56] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:04:56] Clicking on 'Test Cases Link'
+[ERROR] [05-12-2026 18:04:56] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'Test Cases' })[22m
+
+[INFO] [05-12-2026 18:05:01] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:14] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:14] Clicking on 'API Testing Link'
+[ERROR] [05-12-2026 18:05:14] Failed to click on 'API Testing Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'API Testing' }) resolved to 2 elements:
+    1) <a href="/api_list">…</a> aka getByRole('link', { name: ' API Testing' })
+    2) <div role="link" tabindex="0" data-google-vignette="false" data-google-interstitial="false" aria-label="API Testing tutorials" class="google-anno-skip google-anno-sc">…</div> aka getByRole('link', { name: 'API Testing tutorials' })
+
+Call log:
+[2m  - waiting for getByRole('link', { name: 'API Testing' })[22m
+
+[INFO] [05-12-2026 18:05:19] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:23] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:23] Clicking on 'API Testing Link'
+[INFO] [05-12-2026 18:05:25] [SUCCESS] Successfully clicked on 'API Testing Link'
+[INFO] [05-12-2026 18:05:29] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:37] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:37] Clicking on 'Video Tutorials Link'
+[INFO] [05-12-2026 18:05:39] [SUCCESS] Successfully clicked on 'Video Tutorials Link'
+[INFO] [05-12-2026 18:05:41] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:51] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:51] Clicking on 'Contact Us Link'
+[INFO] [05-12-2026 18:05:53] [SUCCESS] Successfully clicked on 'Contact Us Link'
+[INFO] [05-12-2026 19:30:44] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:44] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[INFO] [05-12-2026 19:30:45] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:46] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[INFO] [05-12-2026 19:30:47] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:47] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[INFO] [05-12-2026 19:30:49] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:49] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[INFO] [05-12-2026 19:30:51] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:51] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined
+[INFO] [05-12-2026 19:30:53] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:53] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined

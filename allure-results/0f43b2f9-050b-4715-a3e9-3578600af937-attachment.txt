@@ -1,0 +1,3 @@
+[INFO] [05/12/2026, 17:49:02] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:49:10] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05/12/2026, 17:49:10] Clicking on 'Test Cases Link'

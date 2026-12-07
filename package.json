@@ -1,0 +1,28 @@
+{
+  "name": "automationexrcise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandeepex/Automation-Exercise-Playwright-Demo-Framework-.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sandeepex/Automation-Exercise-Playwright-Demo-Framework-/issues"
+  },
+  "homepage": "https://github.com/sandeepex/Automation-Exercise-Playwright-Demo-Framework-#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "winston": "^3.19.0",
+    "xlsx": "^0.18.5"
+  }
+}

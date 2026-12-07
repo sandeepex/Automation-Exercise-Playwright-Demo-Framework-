@@ -1,0 +1,10 @@
+[INFO] [05-12-2026 18:05:01] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:14] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:14] Clicking on 'API Testing Link'
+[ERROR] [05-12-2026 18:05:14] Failed to click on 'API Testing Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'API Testing' }) resolved to 2 elements:
+    1) <a href="/api_list">…</a> aka getByRole('link', { name: ' API Testing' })
+    2) <div role="link" tabindex="0" data-google-vignette="false" data-google-interstitial="false" aria-label="API Testing tutorials" class="google-anno-skip google-anno-sc">…</div> aka getByRole('link', { name: 'API Testing tutorials' })
+
+Call log:
+  - waiting for getByRole('link', { name: 'API Testing' })
+

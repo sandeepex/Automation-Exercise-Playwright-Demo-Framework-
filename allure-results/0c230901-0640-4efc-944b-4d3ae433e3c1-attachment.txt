@@ -1,0 +1,4 @@
+[INFO] [05/12/2026, 17:32:19] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:32:25] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05/12/2026, 17:32:25] Clicking on 'Products Link'
+[SUCCESS] [05/12/2026, 17:32:27] Successfully clicked on 'Products Link'

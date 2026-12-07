@@ -1,0 +1,8 @@
+[INFO] [05/12/2026, 17:31:48] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:31:54] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05/12/2026, 17:31:54] Scrolling to element 'Subscription Heading'
+[SUCCESS] [05/12/2026, 17:31:55] Successfully scrolled to element 'Subscription Heading'
+[INFO] [05/12/2026, 17:31:55] Entering text into 'Subscription Email'
+[SUCCESS] [05/12/2026, 17:31:55] Successfully entered text into 'Subscription Email'
+[INFO] [05/12/2026, 17:31:55] Clicking on 'Subscribe Button'
+[SUCCESS] [05/12/2026, 17:31:56] Successfully clicked on 'Subscribe Button'

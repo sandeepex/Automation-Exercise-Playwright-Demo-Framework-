@@ -1,0 +1,3 @@
+[INFO] [05/12/2026, 17:33:19] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:33:32] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05/12/2026, 17:33:32] Clicking on 'Signup/Login Link'

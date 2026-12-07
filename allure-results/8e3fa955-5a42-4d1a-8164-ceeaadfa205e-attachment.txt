@@ -1,0 +1,4 @@
+[INFO] [05-12-2026 18:05:41] Navigating to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:51] [SUCCESS] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05-12-2026 18:05:51] Clicking on 'Contact Us Link'
+[INFO] [05-12-2026 18:05:53] [SUCCESS] Successfully clicked on 'Contact Us Link'

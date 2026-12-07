@@ -1,0 +1,2 @@
+[INFO] [05-12-2026 19:30:47] Navigating to 'undefined'
+[ERROR] [05-12-2026 19:30:47] Failed to navigate to 'undefined'. page.goto: url: expected string, got undefined

@@ -1,0 +1,4 @@
+[INFO] [05/12/2026, 17:35:29] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:35:34] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05/12/2026, 17:35:34] Clicking on 'API Testing Link'
+[SUCCESS] [05/12/2026, 17:35:36] Successfully clicked on 'API Testing Link'

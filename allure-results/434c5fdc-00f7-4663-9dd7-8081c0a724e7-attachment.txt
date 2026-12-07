@@ -1,0 +1,4 @@
+[INFO] [05/12/2026, 17:31:30] Navigating to 'https://www.automationexercise.com'
+[SUCCESS] [05/12/2026, 17:31:40] Successfully navigated to 'https://www.automationexercise.com'
+[INFO] [05/12/2026, 17:31:40] Scrolling to element 'Subscription Heading'
+[SUCCESS] [05/12/2026, 17:31:40] Successfully scrolled to element 'Subscription Heading'

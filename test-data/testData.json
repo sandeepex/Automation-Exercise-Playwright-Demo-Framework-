@@ -1,0 +1,18 @@
+{
+    "environment": {
+        "name": "QA",
+        "baseURL": "https://automationexercise.com"
+    },
+    "valid": {
+        "username": "test@example.com",
+        "password": "Password123"
+    },
+    "invalid": {
+        "username": "test@example.com",
+        "password": "WrongPassword"
+    },
+    "blank": {
+        "username": "test@example.com",
+        "password": ""
+    }
+}

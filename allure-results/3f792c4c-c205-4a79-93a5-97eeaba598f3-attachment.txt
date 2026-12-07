@@ -1,0 +1,7 @@
+[ERROR] [05/12/2026, 17:49:24] Failed to click on 'Test Cases Link'. locator.click: Error: strict mode violation: getByRole('link', { name: 'Test Cases' }) resolved to 2 elements:
+    1) <a href="/test_cases">…</a> aka getByRole('link', { name: ' Test Cases' })
+    2) <a href="/test_cases" class="test_cases_list">…</a> aka getByRole('link', { name: 'Test Cases', exact: true })
+
+Call log:
+  - waiting for getByRole('link', { name: 'Test Cases' })
+
